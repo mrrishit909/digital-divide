@@ -1,0 +1,44 @@
+{
+  "funnel": {
+    "counties in ACS file (50 states, DC, PR)": 3222,
+    "without Puerto Rico": 3144,
+    "matched to a 2023 rural-urban code": 3144,
+    "with all model variables": 3143
+  },
+  "national": {
+    "households": 129227496,
+    "no_subscription": 0.08881898477704776,
+    "no_access": 0.06505788056127003,
+    "cellular_only": 0.11467143958279591,
+    "no_computer": 0.04504824576961547,
+    "households_no_subscription": 11477855
+  },
+  "fits": {
+    "rurality only": {
+      "r2": 0.3011334690989217,
+      "n": 3143
+    },
+    "income, age, education only": {
+      "r2": 0.6202184310277381,
+      "n": 3143
+    },
+    "all": {
+      "r2": 0.6676335746323914,
+      "n": 3143
+    },
+    "all + state": {
+      "r2": 0.7168387646767819,
+      "n": 3143
+    }
+  },
+  "counties_reliable_moe_le_5pts": 1892,
+  "county_no_subscription_quantiles": {
+    "0.1": 0.0709,
+    "0.5": 0.1273,
+    "0.9": 0.2094
+  },
+  "florida": {
+    "households": 8752810,
+    "no_subscription": 0.0828224307393854
+  }
+}
